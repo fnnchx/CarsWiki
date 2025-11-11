@@ -1,0 +1,16 @@
+﻿@model AssignRoleViewModel
+@{
+    ViewData["Title"] = "Назначить роль";
+}
+
+<h2>Set role for @Model.Email</h2>
+
+<form asp-action="Assign" method="post">
+    <input type="hidden" asp-for="UserId" />
+    <div class="form-group">
+        <label asp-for="SelectedRole">Choose role:</label>
+        <select asp-for="SelectedRole" class="form-control" asp-items="Model.Roles"></select>
+    </div>
+    <button type="submit" class="btn btn-success mt-2">Set</button>
+    <a asp-action="Index" class="btn btn-secondary mt-2">Back</a>
+</form>

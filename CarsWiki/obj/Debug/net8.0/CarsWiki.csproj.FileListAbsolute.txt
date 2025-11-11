@@ -1,0 +1,9 @@
+C:\Users\Danila\source\repos\CarsWiki\CarsWiki\obj\Debug\net8.0\CarsWiki.csproj.AssemblyReference.cache
+C:\Users\Danila\source\repos\CarsWiki\CarsWiki\obj\Debug\net8.0\CarsWiki.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Danila\source\repos\CarsWiki\CarsWiki\obj\Debug\net8.0\CarsWiki.AssemblyInfoInputs.cache
+C:\Users\Danila\source\repos\CarsWiki\CarsWiki\obj\Debug\net8.0\CarsWiki.AssemblyInfo.cs
+C:\Users\Danila\source\repos\CarsWiki\CarsWiki\obj\Debug\net8.0\CarsWiki.csproj.CoreCompileInputs.cache
+C:\Users\Danila\source\repos\CarsWiki\CarsWiki\obj\Debug\net8.0\CarsWiki.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\Danila\source\repos\CarsWiki\CarsWiki\obj\Debug\net8.0\CarsWiki.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Danila\source\repos\CarsWiki\CarsWiki\obj\Debug\net8.0\CarsWiki.RazorAssemblyInfo.cache
+C:\Users\Danila\source\repos\CarsWiki\CarsWiki\obj\Debug\net8.0\CarsWiki.RazorAssemblyInfo.cs

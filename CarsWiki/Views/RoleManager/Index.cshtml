@@ -1,0 +1,28 @@
+﻿@model List<UserRolesViewModel>
+@{
+    ViewData["Title"] = "Role manager";
+}
+
+<h2>Role manager</h2>
+
+<table class="table table-striped">
+    <thead>
+        <tr>
+            <th>Email</th>
+            <th>Roles</th>
+            <th>Actions</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var user in Model)
+        {
+                <tr>
+                    <td>@user.Email</td>
+                    <td>@string.Join(", ", user.Roles)</td>
+                    <td>
+                        <a asp-action="Assign" asp-route-userId="@user.UserId" class="btn btn-sm btn-primary">Set Role</a>
+                    </td>
+                </tr>
+        }
+    </tbody>
+</table>

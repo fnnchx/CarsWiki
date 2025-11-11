@@ -1,0 +1,75 @@
+body {
+    background-color: #ffffff;
+    color: #000000;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Navbar */
+.navbar {
+    background-color: #b30000; /* насыщенный красный */
+    border-bottom: 3px solid #660000;
+}
+
+    .navbar .navbar-brand,
+    .navbar .nav-link {
+        color: #ffffff;
+    }
+
+        .navbar .nav-link:hover,
+        .navbar .nav-link:focus {
+            color: #dddddd;
+        }
+
+.navbar-toggler {
+    border-color: rgba(255, 255, 255, 0.2);
+}
+
+.navbar-toggler-icon {
+    background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 30 30' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='rgba%28255,255,255,0.7%29' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
+}
+
+/* Footer */
+footer {
+    background-color: #f8f8f8;
+    color: #000000;
+    padding: 1rem 0;
+}
+
+    footer a {
+        color: #b30000;
+    }
+
+        footer a:hover {
+            color: #660000;
+        }
+
+/* —сылки по сайту */
+.container a {
+    color: #b30000;
+    text-decoration: none;
+}
+
+    .container a:hover {
+        text-decoration: underline;
+    }
+
+/*  нопки */
+.btn-primary {
+    background-color: #b30000;
+    border-color: #990000;
+    color: #ffffff;
+}
+
+    .btn-primary:hover,
+    .btn-primary:focus {
+        background-color: #990000;
+        border-color: #800000;
+        color: #ffffff;
+    }
+
+.main-content {
+    background-color: #ffffff;
+    padding: 1rem;
+    border-radius: 0.25rem;
+    color: #000000;
+}

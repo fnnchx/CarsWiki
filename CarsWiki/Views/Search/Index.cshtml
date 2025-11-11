@@ -1,0 +1,52 @@
+﻿@model SearchViewModel
+@{
+    ViewData["Title"] = "Search Results";
+}
+
+<h2>Search Results for "@Model.SearchTerm"</h2>
+
+@if (!Model.Characters.Any() && !Model.Appearances.Any() && !Model.Locations.Any())
+{
+    <p>No results found.</p>
+}
+else
+{
+    @if (Model.Characters.Any())
+    {
+        <h3>Characters</h3>
+        <ul>
+            @foreach (var c in Model.Characters)
+            {
+                <li>
+                    <a asp-controller="Character" asp-action="Details" asp-route-id="@c.Id">@c.Name</a>
+                </li>
+            }
+        </ul>
+    }
+
+    @if (Model.Appearances.Any())
+    {
+        <h3>Appearances</h3>
+        <ul>
+            @foreach (var a in Model.Appearances)
+            {
+                <li>
+                    <a asp-controller="Appearance" asp-action="Details" asp-route-id="@a.Id">@a.Title</a>
+                </li>
+            }
+        </ul>
+    }
+
+    @if (Model.Locations.Any())
+    {
+        <h3>Locations</h3>
+        <ul>
+            @foreach (var l in Model.Locations)
+            {
+                <li>
+                    <a asp-controller="Location" asp-action="Details" asp-route-id="@l.Id">@l.Name</a>
+                </li>
+            }
+         </ul>
+    }
+}

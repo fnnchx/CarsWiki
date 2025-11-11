@@ -1,0 +1,13 @@
+﻿@model IEnumerable<Character>
+
+<form method="get">
+    <input name="search" placeholder="Поиск..." />
+    <button type="submit">Искать</button>
+</form>
+
+<ul>
+    @foreach (var c in Model)
+    {
+        <li><a href="@Url.Action("Details", "Characters", new { id = c.Id })">@c.Name</a></li>
+    }
+</ul>

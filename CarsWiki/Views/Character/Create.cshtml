@@ -1,0 +1,65 @@
+﻿@* Views/Character/Create.cshtml *@
+@model CarsWiki.Models.Character
+@{
+    ViewData["Title"] = "Create Character";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<h2>Create Character</h2>
+<hr />
+<form asp-action="Create" enctype="multipart/form-data">
+    <div class="row">
+        <div class="col-md-6">
+            <div class="form-group mb-3">
+                <label asp-for="Name" class="form-label"></label>
+                <input asp-for="Name" class="form-control" />
+                <span asp-validation-for="Name" class="text-danger"></span>
+            </div>
+            <div class="form-group mb-3">
+                <label asp-for="Description" class="form-label"></label>
+                <textarea asp-for="Description" class="form-control"></textarea>
+                <span asp-validation-for="Description" class="text-danger"></span>
+            </div>
+            <div class="form-group mb-3">
+                <label asp-for="PrototypeVehicle" class="form-label"></label>
+                <input asp-for="PrototypeVehicle" class="form-control" />
+                <span asp-validation-for="PrototypeVehicle" class="text-danger"></span>
+            </div>
+            <div class="form-group mb-3">
+                <label asp-for="VoiceActors" class="form-label"></label>
+                <input asp-for="VoiceActors" class="form-control" />
+                <span asp-validation-for="VoiceActors" class="text-danger"></span>
+            </div>
+            <div class="form-group mb-3">
+                <label class="form-label">Upload Image</label>
+                <input type="file" name="ImageFile" class="form-control" />
+            </div>
+        </div>
+
+        <div class="col-md-6">
+            <div class="form-group mb-3">
+                <label class="form-label">First Appearance</label>
+                <select asp-for="FirstAppearanceId" class="form-control" asp-items="ViewBag.FirstAppearances"></select>
+            </div>
+            <div class="form-group mb-3">
+                <label class="form-label">Appearances</label>
+                <select asp-for="AppearanceIds" class="form-control" asp-items="ViewBag.Appearances" multiple></select>
+            </div>
+            <div class="form-group mb-3">
+                <label class="form-label">Locations</label>
+                <select asp-for="LocationIds" class="form-control" asp-items="ViewBag.Locations" multiple></select>
+            </div>
+        </div>
+    </div>
+
+    <div class="form-group mt-3">
+        <button type="submit" class="btn btn-success">Save</button>
+        <a asp-action="Index" class="btn btn-secondary">Cancel</a>
+    </div>
+</form>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}

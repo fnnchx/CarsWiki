@@ -1,0 +1,75 @@
+﻿@using Microsoft.AspNetCore.Identity
+@* Views/Character/Details.cshtml *@
+@model CarsWiki.Models.Character
+@{
+    ViewData["Title"] = "Character Details";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+@inject UserManager<IdentityUser> UserManager
+@inject SignInManager<IdentityUser> SignInManager
+
+
+@{
+    var currentUserId = UserManager.GetUserId(User);
+    var isAdmin = User.IsInRole("Admin"); // Название роли — "Admin"
+    var isAuthor = Model.AuthorId == currentUserId;
+}
+<h2>@Model.Name</h2>
+<div class="row">
+    <div class="col-md-4">
+        @if (Model.ImageData != null)
+        {
+            var imageBase64 = Convert.ToBase64String(Model.ImageData);
+            var imageSrc = $"data:{Model.ImageMimeType};base64,{imageBase64}";
+            <img src="@imageSrc" class="img-fluid rounded" alt="@Model.Name" />
+        }
+    </div>
+    <div class="col-md-8">
+        <dl class="row">
+            <dt class="col-sm-4">Description</dt>
+            <dd class="col-sm-8">@Model.Description</dd>
+
+            <dt class="col-sm-4">Prototype Vehicle</dt>
+            <dd class="col-sm-8">@Model.PrototypeVehicle</dd>
+
+            <dt class="col-sm-4">Voice Actors</dt>
+            <dd class="col-sm-8">@Model.VoiceActors</dd>
+
+            <dt class="col-sm-4">First Appearance</dt>
+            <dd class="col-sm-8">@Model.FirstAppearance?.Title</dd>
+
+            <dt class="col-sm-4">Other Appearances</dt>
+            <dd class="col-sm-8">
+                @foreach (var app in Model.CharacterAppearances ?? new List<CarsWiki.Models.CharacterAppearance>())
+                {
+                        <a asp-controller="Appearance" asp-action="Details" asp-route-id="@app.Appearance.Id" class="badge bg-secondary text-decoration-none">
+                            @app.Appearance.Title
+                        </a>
+                }
+            </dd>
+
+            <dt class="col-sm-4">Locations</dt>
+            <dd class="col-sm-8">
+                @foreach (var loc in Model.CharacterLocations)
+                {
+                        <a asp-controller="Location" asp-action="Details" asp-route-id="@loc.Location.Id" class="badge bg-info text-dark text-decoration-none">
+                        @loc.Location.Name
+                </a>
+                }
+            </dd>
+        </dl>
+    </div>
+</div>
+@if (isAuthor || isAdmin)
+{
+    <a asp-action="Edit" asp-route-id="@Model.Id" class="btn btn-primary">Edit</a>
+}
+<a asp-action="Index" class="btn btn-secondary">Back to List</a>
+<hr />
+@if (isAdmin)
+{
+    <form asp-action="Delete" asp-route-id="@Model.Id" method="post">
+        <button type="submit" class="btn btn-danger">Delete</button>
+
+    </form>
+}

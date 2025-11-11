@@ -1,0 +1,66 @@
+﻿@using Microsoft.AspNetCore.Identity
+@model CarsWiki.Models.Appearance
+
+@inject UserManager<IdentityUser> UserManager
+@inject SignInManager<IdentityUser> SignInManager
+
+
+@{
+    var currentUserId = UserManager.GetUserId(User);
+    var isAdmin = User.IsInRole("Admin"); // Название роли — "Admin"
+    var isAuthor = Model.AuthorId == currentUserId;
+}
+@{
+    ViewData["Title"] = "Appearance Details";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<h1 class="mb-4">@Model.Name</h1>
+
+<div class="card shadow-sm border-0">
+    @if (Model.ImageData != null)
+    {
+            <img src="data:@Model.ImageMimeType;base64,@Convert.ToBase64String(Model.ImageData)"
+                 class="card-img-top" style="max-height:400px; object-fit:cover;" />
+    }
+
+    <div class="card-body">
+        <h5 class="card-title">@Model.Title</h5>
+        <p class="card-text"><strong>Description:</strong> @Model.Description</p>
+        <p class="card-text"><strong>Year:</strong> @Model.Year</p>
+        <p class="card-text"><strong>Author:</strong> @Model.Author?.UserName</p>
+
+        <hr />
+
+        <h5>Locations</h5>
+        @if (Model.LocationAppearances != null && Model.LocationAppearances.Any())
+        {
+            <ul class="list-unstyled">
+                @foreach (var loc in Model.LocationAppearances)
+            {
+                    <a asp-controller="Appearance" asp-action="Details" asp-route-id="@loc.Location.Id" class="badge bg-info text-dark text-decoration-none">
+                @loc.Location.Name
+                    </a>
+            }
+            </ul>
+        }
+
+        <h5>Characters</h5>
+        @if (Model.CharacterAppearances != null && Model.CharacterAppearances.Any())
+        {
+            <ul class="list-unstyled">
+                @foreach (var ch in Model.CharacterAppearances)
+            {
+                   <a asp-controller="Appearance" asp-action="Details" asp-route-id="@ch.Character.Id" class="badge bg-secondary text-decoration-none">
+                @ch.Character.Name
+                    </a>
+            }
+            </ul>
+        }
+        @if (isAuthor || isAdmin)
+        {
+            <a asp-action="Edit" asp-route-id="@Model?.Id" class="btn btn-sm btn-outline-primary">Edit</a>
+        }
+        <a asp-action="Index" class="btn btn-sm btn-secondary">Back to List</a>
+    </div>
+</div>

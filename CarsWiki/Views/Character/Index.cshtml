@@ -1,0 +1,53 @@
+﻿@using Microsoft.AspNetCore.Identity
+@* Views/Character/Index.cshtml *@
+@model IEnumerable<CarsWiki.Models.Character>
+@{
+    ViewData["Title"] = "Characters List";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+@inject UserManager<IdentityUser> UserManager
+@inject SignInManager<IdentityUser> SignInManager
+
+
+@{
+    var currentUserId = UserManager.GetUserId(User);
+    var isAdmin = User.IsInRole("Admin");
+}
+
+<h2>Characters</h2>
+@if (User.Identity.IsAuthenticated)
+{
+    <a asp-action="Create" class="btn btn-success mb-3">Add New Character</a>
+}
+<div class="row row-cols-1 row-cols-md-3 g-4">
+    @foreach (var character in Model)
+    {
+            <div class="col">
+                <div class="card h-100">
+                @if (character.ImageData != null)
+                {
+                    var imgSrc = "data:" + character.ImageMimeType + ";base64," + Convert.ToBase64String(character.ImageData);
+                            <img src="@imgSrc" class="card-img-top" alt="@character.Name" />
+                }
+                    <div class="card-body">
+                        <h5 class="card-title">@character.Name</h5>
+                        <p class="card-text">@character.Description?.Substring(0, Math.Min(100, character.Description.Length))...</p>
+                    </div>
+                    <div class="card-footer d-flex justify-content-between">
+                        <a asp-action="Details" asp-route-id="@character.Id" class="btn btn-primary btn-sm">Details</a>
+
+                        @if (character.AuthorId == currentUserId || isAdmin)
+                        {
+                            <a asp-action="Edit" asp-route-id="@character.Id" class="btn btn-warning btn-sm">Edit</a>
+                        }
+                        @if (isAdmin)
+                        {
+                            <form asp-action="Delete" asp-route-id="@character.Id" method="post" onsubmit="return confirm('Are you sure you want to delete this character?');">
+                                <button type="submit" class="btn btn-danger btn-sm">Delete</button>
+                            </form>
+                        }
+                    </div>
+                </div>
+            </div>
+    }
+</div>

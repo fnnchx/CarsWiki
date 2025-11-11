@@ -1,0 +1,506 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Danila\\source\\repos\\CarsWiki\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{161D310B-EAB4-40E9-8B60-2BCE71ADBEFB}|CarsWiki\\CarsWiki.csproj|c:\\users\\danila\\source\\repos\\carswiki\\carswiki\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{161D310B-EAB4-40E9-8B60-2BCE71ADBEFB}|CarsWiki\\CarsWiki.csproj|solutionrelative:carswiki\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{161D310B-EAB4-40E9-8B60-2BCE71ADBEFB}|CarsWiki\\CarsWiki.csproj|c:\\users\\danila\\source\\repos\\carswiki\\carswiki\\controllers\\appearancecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{161D310B-EAB4-40E9-8B60-2BCE71ADBEFB}|CarsWiki\\CarsWiki.csproj|solutionrelative:carswiki\\controllers\\appearancecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{161D310B-EAB4-40E9-8B60-2BCE71ADBEFB}|CarsWiki\\CarsWiki.csproj|c:\\users\\danila\\source\\repos\\carswiki\\carswiki\\controllers\\locationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{161D310B-EAB4-40E9-8B60-2BCE71ADBEFB}|CarsWiki\\CarsWiki.csproj|solutionrelative:carswiki\\controllers\\locationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Visual Studio 2022\\MSBuild\\Current\\Bin\\Roslyn\\Microsoft.CSharp.Core.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{161D310B-EAB4-40E9-8B60-2BCE71ADBEFB}|CarsWiki\\CarsWiki.csproj|c:\\users\\danila\\source\\repos\\carswiki\\carswiki\\controllers\\searchcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{161D310B-EAB4-40E9-8B60-2BCE71ADBEFB}|CarsWiki\\CarsWiki.csproj|solutionrelative:carswiki\\controllers\\searchcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{161D310B-EAB4-40E9-8B60-2BCE71ADBEFB}|CarsWiki\\CarsWiki.csproj|c:\\users\\danila\\source\\repos\\carswiki\\carswiki\\controllers\\rolemanagercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{161D310B-EAB4-40E9-8B60-2BCE71ADBEFB}|CarsWiki\\CarsWiki.csproj|solutionrelative:carswiki\\controllers\\rolemanagercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{161D310B-EAB4-40E9-8B60-2BCE71ADBEFB}|CarsWiki\\CarsWiki.csproj|c:\\users\\danila\\source\\repos\\carswiki\\carswiki\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{161D310B-EAB4-40E9-8B60-2BCE71ADBEFB}|CarsWiki\\CarsWiki.csproj|solutionrelative:carswiki\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{161D310B-EAB4-40E9-8B60-2BCE71ADBEFB}|CarsWiki\\CarsWiki.csproj|c:\\users\\danila\\source\\repos\\carswiki\\carswiki\\controllers\\charactercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{161D310B-EAB4-40E9-8B60-2BCE71ADBEFB}|CarsWiki\\CarsWiki.csproj|solutionrelative:carswiki\\controllers\\charactercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{161D310B-EAB4-40E9-8B60-2BCE71ADBEFB}|CarsWiki\\CarsWiki.csproj|c:\\users\\danila\\source\\repos\\carswiki\\carswiki\\wwwroot\\js\\site.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{161D310B-EAB4-40E9-8B60-2BCE71ADBEFB}|CarsWiki\\CarsWiki.csproj|solutionrelative:carswiki\\wwwroot\\js\\site.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{161D310B-EAB4-40E9-8B60-2BCE71ADBEFB}|CarsWiki\\CarsWiki.csproj|c:\\users\\danila\\source\\repos\\carswiki\\carswiki\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{161D310B-EAB4-40E9-8B60-2BCE71ADBEFB}|CarsWiki\\CarsWiki.csproj|solutionrelative:carswiki\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{161D310B-EAB4-40E9-8B60-2BCE71ADBEFB}|CarsWiki\\CarsWiki.csproj|c:\\users\\danila\\source\\repos\\carswiki\\carswiki\\migrations\\20250626034127_initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{161D310B-EAB4-40E9-8B60-2BCE71ADBEFB}|CarsWiki\\CarsWiki.csproj|solutionrelative:carswiki\\migrations\\20250626034127_initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{161D310B-EAB4-40E9-8B60-2BCE71ADBEFB}|CarsWiki\\CarsWiki.csproj|c:\\users\\danila\\source\\repos\\carswiki\\carswiki\\helpers\\identityseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{161D310B-EAB4-40E9-8B60-2BCE71ADBEFB}|CarsWiki\\CarsWiki.csproj|solutionrelative:carswiki\\helpers\\identityseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{161D310B-EAB4-40E9-8B60-2BCE71ADBEFB}|CarsWiki\\CarsWiki.csproj|c:\\users\\danila\\source\\repos\\carswiki\\carswiki\\helpers\\authoptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{161D310B-EAB4-40E9-8B60-2BCE71ADBEFB}|CarsWiki\\CarsWiki.csproj|solutionrelative:carswiki\\helpers\\authoptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{161D310B-EAB4-40E9-8B60-2BCE71ADBEFB}|CarsWiki\\CarsWiki.csproj|c:\\users\\danila\\source\\repos\\carswiki\\carswiki\\models\\userrolesviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{161D310B-EAB4-40E9-8B60-2BCE71ADBEFB}|CarsWiki\\CarsWiki.csproj|solutionrelative:carswiki\\models\\userrolesviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{161D310B-EAB4-40E9-8B60-2BCE71ADBEFB}|CarsWiki\\CarsWiki.csproj|c:\\users\\danila\\source\\repos\\carswiki\\carswiki\\models\\searchviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{161D310B-EAB4-40E9-8B60-2BCE71ADBEFB}|CarsWiki\\CarsWiki.csproj|solutionrelative:carswiki\\models\\searchviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{161D310B-EAB4-40E9-8B60-2BCE71ADBEFB}|CarsWiki\\CarsWiki.csproj|c:\\users\\danila\\source\\repos\\carswiki\\carswiki\\models\\locationappearance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{161D310B-EAB4-40E9-8B60-2BCE71ADBEFB}|CarsWiki\\CarsWiki.csproj|solutionrelative:carswiki\\models\\locationappearance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{161D310B-EAB4-40E9-8B60-2BCE71ADBEFB}|CarsWiki\\CarsWiki.csproj|c:\\users\\danila\\source\\repos\\carswiki\\carswiki\\models\\location.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{161D310B-EAB4-40E9-8B60-2BCE71ADBEFB}|CarsWiki\\CarsWiki.csproj|solutionrelative:carswiki\\models\\location.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{161D310B-EAB4-40E9-8B60-2BCE71ADBEFB}|CarsWiki\\CarsWiki.csproj|c:\\users\\danila\\source\\repos\\carswiki\\carswiki\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{161D310B-EAB4-40E9-8B60-2BCE71ADBEFB}|CarsWiki\\CarsWiki.csproj|solutionrelative:carswiki\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{161D310B-EAB4-40E9-8B60-2BCE71ADBEFB}|CarsWiki\\CarsWiki.csproj|c:\\users\\danila\\source\\repos\\carswiki\\carswiki\\views\\appearance\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{161D310B-EAB4-40E9-8B60-2BCE71ADBEFB}|CarsWiki\\CarsWiki.csproj|solutionrelative:carswiki\\views\\appearance\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{161D310B-EAB4-40E9-8B60-2BCE71ADBEFB}|CarsWiki\\CarsWiki.csproj|c:\\users\\danila\\source\\repos\\carswiki\\carswiki\\views\\appearance\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{161D310B-EAB4-40E9-8B60-2BCE71ADBEFB}|CarsWiki\\CarsWiki.csproj|solutionrelative:carswiki\\views\\appearance\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{161D310B-EAB4-40E9-8B60-2BCE71ADBEFB}|CarsWiki\\CarsWiki.csproj|c:\\users\\danila\\source\\repos\\carswiki\\carswiki\\migrations\\20250626034127_initial.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{161D310B-EAB4-40E9-8B60-2BCE71ADBEFB}|CarsWiki\\CarsWiki.csproj|solutionrelative:carswiki\\migrations\\20250626034127_initial.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{161D310B-EAB4-40E9-8B60-2BCE71ADBEFB}|CarsWiki\\CarsWiki.csproj|c:\\users\\danila\\source\\repos\\carswiki\\carswiki\\carswiki.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{161D310B-EAB4-40E9-8B60-2BCE71ADBEFB}|CarsWiki\\CarsWiki.csproj|solutionrelative:carswiki\\carswiki.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{161D310B-EAB4-40E9-8B60-2BCE71ADBEFB}|CarsWiki\\CarsWiki.csproj|c:\\users\\danila\\source\\repos\\carswiki\\carswiki\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{161D310B-EAB4-40E9-8B60-2BCE71ADBEFB}|CarsWiki\\CarsWiki.csproj|solutionrelative:carswiki\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{161D310B-EAB4-40E9-8B60-2BCE71ADBEFB}|CarsWiki\\CarsWiki.csproj|c:\\users\\danila\\source\\repos\\carswiki\\carswiki\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.min.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{161D310B-EAB4-40E9-8B60-2BCE71ADBEFB}|CarsWiki\\CarsWiki.csproj|solutionrelative:carswiki\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.min.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{161D310B-EAB4-40E9-8B60-2BCE71ADBEFB}|CarsWiki\\CarsWiki.csproj|c:\\users\\danila\\source\\repos\\carswiki\\carswiki\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{161D310B-EAB4-40E9-8B60-2BCE71ADBEFB}|CarsWiki\\CarsWiki.csproj|solutionrelative:carswiki\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{161D310B-EAB4-40E9-8B60-2BCE71ADBEFB}|CarsWiki\\CarsWiki.csproj|c:\\users\\danila\\source\\repos\\carswiki\\carswiki\\migrations\\20250626051530_migration6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{161D310B-EAB4-40E9-8B60-2BCE71ADBEFB}|CarsWiki\\CarsWiki.csproj|solutionrelative:carswiki\\migrations\\20250626051530_migration6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{161D310B-EAB4-40E9-8B60-2BCE71ADBEFB}|CarsWiki\\CarsWiki.csproj|c:\\users\\danila\\source\\repos\\carswiki\\carswiki\\views\\appearance\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{161D310B-EAB4-40E9-8B60-2BCE71ADBEFB}|CarsWiki\\CarsWiki.csproj|solutionrelative:carswiki\\views\\appearance\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{161D310B-EAB4-40E9-8B60-2BCE71ADBEFB}|CarsWiki\\CarsWiki.csproj|c:\\users\\danila\\source\\repos\\carswiki\\carswiki\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{161D310B-EAB4-40E9-8B60-2BCE71ADBEFB}|CarsWiki\\CarsWiki.csproj|solutionrelative:carswiki\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{161D310B-EAB4-40E9-8B60-2BCE71ADBEFB}|CarsWiki\\CarsWiki.csproj|c:\\users\\danila\\source\\repos\\carswiki\\carswiki\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{161D310B-EAB4-40E9-8B60-2BCE71ADBEFB}|CarsWiki\\CarsWiki.csproj|solutionrelative:carswiki\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{161D310B-EAB4-40E9-8B60-2BCE71ADBEFB}|CarsWiki\\CarsWiki.csproj|c:\\users\\danila\\source\\repos\\carswiki\\carswiki\\models\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{161D310B-EAB4-40E9-8B60-2BCE71ADBEFB}|CarsWiki\\CarsWiki.csproj|solutionrelative:carswiki\\models\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Danila\\source\\repos\\CarsWiki\\CarsWiki\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "CarsWiki\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\Danila\\source\\repos\\CarsWiki\\CarsWiki\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "CarsWiki\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAAACgAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-05T10:40:18.394Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Microsoft.CSharp.Core.targets",
+              "DocumentMoniker": "D:\\Visual Studio 2022\\MSBuild\\Current\\Bin\\Roslyn\\Microsoft.CSharp.Core.targets",
+              "ToolTip": "D:\\Visual Studio 2022\\MSBuild\\Current\\Bin\\Roslyn\\Microsoft.CSharp.Core.targets",
+              "ViewState": "AgIAAEcAAAAAAAAAAAApwF4AAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2025-07-04T09:46:15.934Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LocationController.cs",
+              "DocumentMoniker": "C:\\Users\\Danila\\source\\repos\\CarsWiki\\CarsWiki\\Controllers\\LocationController.cs",
+              "RelativeDocumentMoniker": "CarsWiki\\Controllers\\LocationController.cs",
+              "ToolTip": "C:\\Users\\Danila\\source\\repos\\CarsWiki\\CarsWiki\\Controllers\\LocationController.cs",
+              "RelativeToolTip": "CarsWiki\\Controllers\\LocationController.cs",
+              "ViewState": "AgIAAKYAAAAAAAAAAAAAALwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-26T16:14:03.91Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "RoleManagerController.cs",
+              "DocumentMoniker": "C:\\Users\\Danila\\source\\repos\\CarsWiki\\CarsWiki\\Controllers\\RoleManagerController.cs",
+              "RelativeDocumentMoniker": "CarsWiki\\Controllers\\RoleManagerController.cs",
+              "ToolTip": "C:\\Users\\Danila\\source\\repos\\CarsWiki\\CarsWiki\\Controllers\\RoleManagerController.cs",
+              "RelativeToolTip": "CarsWiki\\Controllers\\RoleManagerController.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAAAEAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-26T16:14:05.426Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SearchController.cs",
+              "DocumentMoniker": "C:\\Users\\Danila\\source\\repos\\CarsWiki\\CarsWiki\\Controllers\\SearchController.cs",
+              "RelativeDocumentMoniker": "CarsWiki\\Controllers\\SearchController.cs",
+              "ToolTip": "C:\\Users\\Danila\\source\\repos\\CarsWiki\\CarsWiki\\Controllers\\SearchController.cs",
+              "RelativeToolTip": "CarsWiki\\Controllers\\SearchController.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAAAC4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-26T16:14:07.431Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\Danila\\source\\repos\\CarsWiki\\CarsWiki\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "CarsWiki\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\Danila\\source\\repos\\CarsWiki\\CarsWiki\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "CarsWiki\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAACAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-26T16:14:01.784Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CharacterController.cs",
+              "DocumentMoniker": "C:\\Users\\Danila\\source\\repos\\CarsWiki\\CarsWiki\\Controllers\\CharacterController.cs",
+              "RelativeDocumentMoniker": "CarsWiki\\Controllers\\CharacterController.cs",
+              "ToolTip": "C:\\Users\\Danila\\source\\repos\\CarsWiki\\CarsWiki\\Controllers\\CharacterController.cs",
+              "RelativeToolTip": "CarsWiki\\Controllers\\CharacterController.cs",
+              "ViewState": "AgIAAPIAAAAAAAAAAAAIwA8BAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-26T16:13:59.897Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AppearanceController.cs",
+              "DocumentMoniker": "C:\\Users\\Danila\\source\\repos\\CarsWiki\\CarsWiki\\Controllers\\AppearanceController.cs",
+              "RelativeDocumentMoniker": "CarsWiki\\Controllers\\AppearanceController.cs",
+              "ToolTip": "C:\\Users\\Danila\\source\\repos\\CarsWiki\\CarsWiki\\Controllers\\AppearanceController.cs",
+              "RelativeToolTip": "CarsWiki\\Controllers\\AppearanceController.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAABEAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-26T16:13:58.157Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "site.js",
+              "DocumentMoniker": "C:\\Users\\Danila\\source\\repos\\CarsWiki\\CarsWiki\\wwwroot\\js\\site.js",
+              "RelativeDocumentMoniker": "CarsWiki\\wwwroot\\js\\site.js",
+              "ToolTip": "C:\\Users\\Danila\\source\\repos\\CarsWiki\\CarsWiki\\wwwroot\\js\\site.js",
+              "RelativeToolTip": "CarsWiki\\wwwroot\\js\\site.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-07-03T20:29:53.769Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "20250626034127_Initial.cs",
+              "DocumentMoniker": "C:\\Users\\Danila\\source\\repos\\CarsWiki\\CarsWiki\\Migrations\\20250626034127_Initial.cs",
+              "RelativeDocumentMoniker": "CarsWiki\\Migrations\\20250626034127_Initial.cs",
+              "ToolTip": "C:\\Users\\Danila\\source\\repos\\CarsWiki\\CarsWiki\\Migrations\\20250626034127_Initial.cs",
+              "RelativeToolTip": "CarsWiki\\Migrations\\20250626034127_Initial.cs",
+              "ViewState": "AgIAAHoAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-03T20:39:24.386Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "IdentitySeeder.cs",
+              "DocumentMoniker": "C:\\Users\\Danila\\source\\repos\\CarsWiki\\CarsWiki\\Helpers\\IdentitySeeder.cs",
+              "RelativeDocumentMoniker": "CarsWiki\\Helpers\\IdentitySeeder.cs",
+              "ToolTip": "C:\\Users\\Danila\\source\\repos\\CarsWiki\\CarsWiki\\Helpers\\IdentitySeeder.cs",
+              "RelativeToolTip": "CarsWiki\\Helpers\\IdentitySeeder.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-03T20:39:02.502Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AuthOptions.cs",
+              "DocumentMoniker": "C:\\Users\\Danila\\source\\repos\\CarsWiki\\CarsWiki\\Helpers\\AuthOptions.cs",
+              "RelativeDocumentMoniker": "CarsWiki\\Helpers\\AuthOptions.cs",
+              "ToolTip": "C:\\Users\\Danila\\source\\repos\\CarsWiki\\CarsWiki\\Helpers\\AuthOptions.cs",
+              "RelativeToolTip": "CarsWiki\\Helpers\\AuthOptions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-03T20:38:44.231Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\Users\\Danila\\source\\repos\\CarsWiki\\CarsWiki\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "CarsWiki\\wwwroot\\css\\site.css",
+              "ToolTip": "C:\\Users\\Danila\\source\\repos\\CarsWiki\\CarsWiki\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "CarsWiki\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAACsAAAAAAAAAAAAgwEsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-07-03T14:17:15.308Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "LocationAppearance.cs",
+              "DocumentMoniker": "C:\\Users\\Danila\\source\\repos\\CarsWiki\\CarsWiki\\Models\\LocationAppearance.cs",
+              "RelativeDocumentMoniker": "CarsWiki\\Models\\LocationAppearance.cs",
+              "ToolTip": "C:\\Users\\Danila\\source\\repos\\CarsWiki\\CarsWiki\\Models\\LocationAppearance.cs",
+              "RelativeToolTip": "CarsWiki\\Models\\LocationAppearance.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-28T07:05:07.375Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "SearchViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Danila\\source\\repos\\CarsWiki\\CarsWiki\\Models\\SearchViewModel.cs",
+              "RelativeDocumentMoniker": "CarsWiki\\Models\\SearchViewModel.cs",
+              "ToolTip": "C:\\Users\\Danila\\source\\repos\\CarsWiki\\CarsWiki\\Models\\SearchViewModel.cs",
+              "RelativeToolTip": "CarsWiki\\Models\\SearchViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-28T07:05:09.774Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "UserRolesViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Danila\\source\\repos\\CarsWiki\\CarsWiki\\Models\\UserRolesViewModel.cs",
+              "RelativeDocumentMoniker": "CarsWiki\\Models\\UserRolesViewModel.cs",
+              "ToolTip": "C:\\Users\\Danila\\source\\repos\\CarsWiki\\CarsWiki\\Models\\UserRolesViewModel.cs",
+              "RelativeToolTip": "CarsWiki\\Models\\UserRolesViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-28T07:05:10.978Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Location.cs",
+              "DocumentMoniker": "C:\\Users\\Danila\\source\\repos\\CarsWiki\\CarsWiki\\Models\\Location.cs",
+              "RelativeDocumentMoniker": "CarsWiki\\Models\\Location.cs",
+              "ToolTip": "C:\\Users\\Danila\\source\\repos\\CarsWiki\\CarsWiki\\Models\\Location.cs",
+              "RelativeToolTip": "CarsWiki\\Models\\Location.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-03T20:31:52.832Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Danila\\source\\repos\\CarsWiki\\CarsWiki\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "CarsWiki\\Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\Danila\\source\\repos\\CarsWiki\\CarsWiki\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "CarsWiki\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-03T20:31:51.593Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "CarsWiki.csproj",
+              "DocumentMoniker": "C:\\Users\\Danila\\source\\repos\\CarsWiki\\CarsWiki\\CarsWiki.csproj",
+              "RelativeDocumentMoniker": "CarsWiki\\CarsWiki.csproj",
+              "ToolTip": "C:\\Users\\Danila\\source\\repos\\CarsWiki\\CarsWiki\\CarsWiki.csproj",
+              "RelativeToolTip": "CarsWiki\\CarsWiki.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-06-26T16:01:27.336Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "additional-methods.min.js",
+              "DocumentMoniker": "C:\\Users\\Danila\\source\\repos\\CarsWiki\\CarsWiki\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.min.js",
+              "RelativeDocumentMoniker": "CarsWiki\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.min.js",
+              "ToolTip": "C:\\Users\\Danila\\source\\repos\\CarsWiki\\CarsWiki\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.min.js",
+              "RelativeToolTip": "CarsWiki\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.min.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAABdDgAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-07-03T15:19:15.772Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Danila\\source\\repos\\CarsWiki\\CarsWiki\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "CarsWiki\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Danila\\source\\repos\\CarsWiki\\CarsWiki\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "CarsWiki\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACwAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-03T14:17:57.743Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "20250626051530_Migration6.cs",
+              "DocumentMoniker": "C:\\Users\\Danila\\source\\repos\\CarsWiki\\CarsWiki\\Migrations\\20250626051530_Migration6.cs",
+              "RelativeDocumentMoniker": "CarsWiki\\Migrations\\20250626051530_Migration6.cs",
+              "ToolTip": "C:\\Users\\Danila\\source\\repos\\CarsWiki\\CarsWiki\\Migrations\\20250626051530_Migration6.cs",
+              "RelativeToolTip": "CarsWiki\\Migrations\\20250626051530_Migration6.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-28T08:17:21.45Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "additional-methods.js",
+              "DocumentMoniker": "C:\\Users\\Danila\\source\\repos\\CarsWiki\\CarsWiki\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js",
+              "RelativeDocumentMoniker": "CarsWiki\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js",
+              "ToolTip": "C:\\Users\\Danila\\source\\repos\\CarsWiki\\CarsWiki\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js",
+              "RelativeToolTip": "CarsWiki\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js",
+              "ViewState": "AgIAAHIFAAAAAAAAAAAswIUFAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-07-03T15:19:01.126Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\Danila\\source\\repos\\CarsWiki\\CarsWiki\\Views\\Appearance\\Edit.cshtml",
+              "RelativeDocumentMoniker": "CarsWiki\\Views\\Appearance\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\Danila\\source\\repos\\CarsWiki\\CarsWiki\\Views\\Appearance\\Edit.cshtml",
+              "RelativeToolTip": "CarsWiki\\Views\\Appearance\\Edit.cshtml",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAAAC0AAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-28T07:05:43.05Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\Danila\\source\\repos\\CarsWiki\\CarsWiki\\Views\\Appearance\\Details.cshtml",
+              "RelativeDocumentMoniker": "CarsWiki\\Views\\Appearance\\Details.cshtml",
+              "ToolTip": "C:\\Users\\Danila\\source\\repos\\CarsWiki\\CarsWiki\\Views\\Appearance\\Details.cshtml",
+              "RelativeToolTip": "CarsWiki\\Views\\Appearance\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-28T07:05:45.911Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "20250626034127_Initial.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Danila\\source\\repos\\CarsWiki\\CarsWiki\\Migrations\\20250626034127_Initial.Designer.cs",
+              "RelativeDocumentMoniker": "CarsWiki\\Migrations\\20250626034127_Initial.Designer.cs",
+              "ToolTip": "C:\\Users\\Danila\\source\\repos\\CarsWiki\\CarsWiki\\Migrations\\20250626034127_Initial.Designer.cs",
+              "RelativeToolTip": "CarsWiki\\Migrations\\20250626034127_Initial.Designer.cs",
+              "ViewState": "AgIAAFABAAAAAAAAAAAAAMABAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-03T15:30:42.972Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Danila\\source\\repos\\CarsWiki\\CarsWiki\\Views\\Appearance\\Create.cshtml",
+              "RelativeDocumentMoniker": "CarsWiki\\Views\\Appearance\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Danila\\source\\repos\\CarsWiki\\CarsWiki\\Views\\Appearance\\Create.cshtml",
+              "RelativeToolTip": "CarsWiki\\Views\\Appearance\\Create.cshtml",
+              "ViewState": "AgIAACkAAAAAAAAAAAAewDkAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-28T07:05:14.925Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Danila\\source\\repos\\CarsWiki\\CarsWiki\\appsettings.json",
+              "RelativeDocumentMoniker": "CarsWiki\\appsettings.json",
+              "ToolTip": "C:\\Users\\Danila\\source\\repos\\CarsWiki\\CarsWiki\\appsettings.json",
+              "RelativeToolTip": "CarsWiki\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAABpAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-06-26T16:20:18.261Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\Danila\\source\\repos\\CarsWiki\\CarsWiki\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "CarsWiki\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\Danila\\source\\repos\\CarsWiki\\CarsWiki\\appsettings.Development.json",
+              "RelativeToolTip": "CarsWiki\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-06-26T16:20:29.468Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Danila\\source\\repos\\CarsWiki\\CarsWiki\\Models\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "CarsWiki\\Models\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\Danila\\source\\repos\\CarsWiki\\CarsWiki\\Models\\AppDbContext.cs",
+              "RelativeToolTip": "CarsWiki\\Models\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-26T15:54:07.854Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
